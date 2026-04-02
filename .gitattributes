@@ -1,0 +1,12 @@
+* text=auto
+
+# Linux shell scripts always use LF
+scripts/linux/*.sh text eol=lf
+
+# Windows batch files always use CRLF
+scripts/windows/*.bat text eol=crlf
+
+# Source code
+*.cpp text eol=lf
+*.h   text eol=lf
+*.md  text eol=lf
